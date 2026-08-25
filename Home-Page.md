@@ -9,4 +9,5 @@ The network that exists locally for a singular host. Virtual machines use a LAN.
 A larger network shared by multiple hosts, meaning every host requires a unique WAN IP.
 '''console
 test
+test
 '''
