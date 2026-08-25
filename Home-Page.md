@@ -14,4 +14,4 @@ Sits between our LAN and WAN. Connects only two networks.
 
 ### DNS Name Resolution
 
-
+Can an IP address be found via the link DNS has given it.
