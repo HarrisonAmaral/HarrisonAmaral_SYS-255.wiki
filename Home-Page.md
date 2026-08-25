@@ -11,3 +11,7 @@ A larger network shared by multiple hosts, meaning every host requires a unique 
 ### fw01
 
 Sits between our LAN and WAN. Connects only two networks.
+
+### DNS Name Resolution
+
+
