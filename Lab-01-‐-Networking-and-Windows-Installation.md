@@ -42,3 +42,14 @@ Do **NOT** use HTTP for the protocol
 
 ## LAN
 
+Select the _Set interface(s) IP address_ option in the console by inputting **2**
+
+Select to configure the LAN by inputting **2**
+
+Do **NOT** use DHCP to configure
+
+Enter your **LAN address** (For this lab it was your assigned one: 10.0.5.2)
+
+Set the subnet mask to **24 bits**
+
+There is **NO** LAN gateway, since your device is the gateway
