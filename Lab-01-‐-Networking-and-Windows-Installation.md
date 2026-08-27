@@ -2,9 +2,9 @@
 
 **Cable the firewall to the proper networks**
 
-net0 is bridged to the **WAN**
+**net0** is bridged to the **WAN**
 
-net1 is bridged to the **LAN**
+**net1** is bridged to the **LAN**
 
 # Assigning Interface
 
