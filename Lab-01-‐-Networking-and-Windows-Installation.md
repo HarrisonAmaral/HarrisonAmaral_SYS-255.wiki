@@ -5,6 +5,7 @@
 net0 is bridged to the **WAN**
 net1 is bridged to the **LAN**
 
+
 ### Assigning Interface
 
 Select the Assign Interfaces option in console by inputting **1**
