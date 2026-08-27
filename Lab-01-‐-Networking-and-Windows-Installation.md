@@ -18,4 +18,5 @@ You will then be prompted with the option to rename the **LAN** (in this lab it 
 
 # Setting Up Interface IP Addresses
 
-Select the 
+Select the _Set interface(s) IP address_ option in the console by inputting **2**
+
