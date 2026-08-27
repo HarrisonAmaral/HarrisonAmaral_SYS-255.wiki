@@ -20,3 +20,4 @@ You will then be prompted with the option to rename the **LAN** (in this lab it 
 
 Select the _Set interface(s) IP address_ option in the console by inputting **2**
 
+Select to configure the WAN by inputting **1**
