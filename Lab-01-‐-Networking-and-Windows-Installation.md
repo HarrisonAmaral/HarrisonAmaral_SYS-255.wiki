@@ -18,6 +18,8 @@ You will then be prompted with the option to rename the **LAN** (For this lab it
 
 # Setting Up Interface IP Addresses
 
+## WAN
+
 Select the _Set interface(s) IP address_ option in the console by inputting **2**
 
 Select to configure the WAN by inputting **1**
@@ -29,4 +31,14 @@ Enter your **WAN address** (For this lab it was your assigned one: 10.0.17.109)
 Set the subnet mask to **24 bits**
 
 Set the **upstream gateway**, and set it to the **default** (For this lab it was 10.0.17.2)
+
+Do **NOT** use DHCP for the IPv6
+
+Press **ENTER** to bypass the IPv6 configuration
+
+Do **NOT** enable DHCP for the WAN
+
+Do **NOT** use HTTP for the protocol
+
+## LAN
 
