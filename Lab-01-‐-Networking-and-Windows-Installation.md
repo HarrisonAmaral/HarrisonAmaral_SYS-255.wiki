@@ -2,9 +2,9 @@
 
 **Cable the firewall to the proper networks**
 
-**net0** is bridged to the **WAN**
+_net0_ is bridged to the **WAN**
 
-**net1** is bridged to the **LAN**
+_net1_ is bridged to the **LAN**
 
 # Assigning Interface
 
@@ -53,3 +53,17 @@ Enter your **LAN address** (For this lab it was your assigned one: 10.0.5.2)
 Set the subnet mask to **24 bits**
 
 There is **NO** LAN gateway, since your device is the gateway
+
+Do **NOT** use DHCP for the IPv6
+
+Press **ENTER** to bypass the IPv6 configuration
+
+Do **NOT** enable DHCP for the LAN
+
+Do **NOT** use HTTP for the protocol
+
+# Configuring the Windows Client
+
+**Cable the Windows client to the proper network**
+
+_net0_ is bridged to the **LAN**
