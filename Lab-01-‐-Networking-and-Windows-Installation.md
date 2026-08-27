@@ -12,12 +12,21 @@ Select the _Assign Interfaces_ option in console by inputting **1**
 
 When asked to configure the VLAN, respond with **NO**
 
-You will then be prompted with the option to rename the **WAN** (in this lab it was renamed to vtnet0)
+You will then be prompted with the option to rename the **WAN** (For this lab it was renamed to vtnet0)
 
-You will then be prompted with the option to rename the **LAN** (in this lab it was renamed to vtnet1)
+You will then be prompted with the option to rename the **LAN** (For this lab it was renamed to vtnet1)
 
 # Setting Up Interface IP Addresses
 
 Select the _Set interface(s) IP address_ option in the console by inputting **2**
 
 Select to configure the WAN by inputting **1**
+
+Do **NOT** use DHCP to configure
+
+Enter your **WAN address** (For this lab it was your assigned one: 10.0.17.109)
+
+Set the subnet mask to **24 bits**
+
+Set the **upstream gateway**, and set it to the **default** (For this lab it was 10.0.17.2)
+
