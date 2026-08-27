@@ -1,4 +1,4 @@
-### Setting Up the Firewall
+# Setting Up the Firewall
 
 **Cable the firewall to the proper networks**
 
