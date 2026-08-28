@@ -67,3 +67,6 @@ Do **NOT** use HTTP for the protocol
 **Cable the Windows client to the proper network!**
 
 _net0_ is bridged to the **LAN**
+
+Open up the Windows Client, and make an administrator account to start with **REMEMBER THE PASSWORD**
+
