@@ -70,7 +70,7 @@ _net0_ is bridged to the **LAN**
 
 Open up the Windows Client, and make a starting administrator account
 
-Once logged in, rename the computer name (For this lab you used wks01-harrison)
+Once logged in, update the computer name (For this lab you used wks01-harrison)
 
 **Renaming the Compute:** _Settings > System > About > Rename this PC_
 
@@ -84,5 +84,34 @@ Add a new user, which will server as the local administrator account
 
 Set a **username** (For this lab you used _harrison.amaral-loc_, with the _-loc_ indicating it's a local user)
 
+Add a description
+
 Set a **password** (Note down the password in a **secure password manager**)
 
+Toggle _Password never expires_ to _true_, and everything else to _false_
+
+Click _Create_ and _X_ out of the _New User_ window (Do not close the _lusrmgr.msc_ yet)
+
+## Setting Administrator Permissions
+
+Open up the _Groups_ tab, and _double-click_ the _Administrators_ group
+
+Enter the **new user's username** into the box, and click _OK_
+
+To switch to the new user, logout and login as the new user
+
+## Configuring the Network
+
+Open up the _run dialog box_ through the _Windows+R_ hotkey
+
+Enter _ncpa.cpl_ and click _OK_
+
+Select _Ethernet_
+
+Open _Properties_
+
+Select _Internet Protocol Version 4 (TCP/IPv4)_
+
+Open _Properties_
+
+Toggle on both _Use the following IP address_ and _Use the following DNS server addresses_
