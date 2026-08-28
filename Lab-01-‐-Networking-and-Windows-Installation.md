@@ -73,3 +73,9 @@ Open up the Windows Client, and make an administrator account to start with **RE
 Once logged in, rename the computer name (For this lab you used wks01-harrison)
 
 **Renaming:** _Settings > System > About > Rename this PC_
+
+## Adding a New Local Administrator
+
+Go into the Windows search bar, and enter _lusrmgr.msc_
+
+Open the software, go to _Users_, right-click and select _New User_
