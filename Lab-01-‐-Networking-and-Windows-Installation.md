@@ -68,7 +68,7 @@ Do **NOT** use HTTP for the protocol
 
 _net0_ is bridged to the **LAN**
 
-Open up the Windows Client, and make an administrator account to start with (You later will create a local administrator account)
+Open up the Windows Client, and make a starting administrator account
 
 Once logged in, rename the computer name (For this lab you used wks01-harrison)
 
