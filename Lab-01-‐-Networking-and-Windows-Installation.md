@@ -34,7 +34,7 @@ Set the **upstream gateway**, and set it to the **default** (For this lab it was
 
 Do **NOT** use DHCP for the IPv6
 
-Press **ENTER** to bypass the IPv6 configuration
+Press _enter_ to bypass the IPv6 configuration
 
 Do **NOT** enable DHCP for the WAN
 
@@ -68,7 +68,7 @@ Do **NOT** use HTTP for the protocol
 
 _net0_ is bridged to the **LAN**
 
-Open up the Windows Client, and make an administrator account to start with **REMEMBER THE PASSWORD**
+Open up the Windows Client, and make an administrator account to start with (You later will create a local administrator account)
 
 Once logged in, rename the computer name (For this lab you used wks01-harrison)
 
@@ -78,8 +78,8 @@ Once logged in, rename the computer name (For this lab you used wks01-harrison)
 
 Go into the Windows search bar, and enter _lusrmgr.msc_
 
-Open the software, go to _Users_, right-click and select _New User_
+Open the software, go to _Users_, _right-click_ and select _New User_
 
-Set the username (For this lab you used _harrison.amaral-loc_, with the _-loc_ indicating it's a local user)
+Set a **username** (For this lab you used _harrison.amaral-loc_, with the _-loc_ indicating it's a local user)
 
-Set a password **REMEMBER THIS PASSWORD**
+Set a **password** (Store this securely, it is **VERY** important)
