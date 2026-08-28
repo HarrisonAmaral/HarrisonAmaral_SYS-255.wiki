@@ -149,3 +149,10 @@ _Override DNS_ should be toggled to _true_
 Click _Next_ until you reach _Configure WAN Interface_
 
 In _Block RFC1918 Private Networks_, _Block private networks from entering via WAN_ should be toggled to _false_
+
+Leave everything else as the default, and finish the _Wizard Setup_
+
+Click _System_ in the top left, and select _User Manager_
+
+Set the password for _admin_ (Note down the password in a **secure password manager**)
+
