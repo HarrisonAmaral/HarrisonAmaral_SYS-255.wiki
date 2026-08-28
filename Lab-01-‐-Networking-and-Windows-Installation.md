@@ -70,3 +70,4 @@ _net0_ is bridged to the **LAN**
 
 Open up the Windows Client, and make an administrator account to start with **REMEMBER THE PASSWORD**
 
+Once logged in, rename the computer name _Settings > System > About > Rename this PC_
