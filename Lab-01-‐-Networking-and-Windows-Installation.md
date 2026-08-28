@@ -116,13 +116,13 @@ Open _Properties_
 
 Toggle on both _Use the following IP address_ and _Use the following DNS server addresses_
 
-Set _IP adress_ to _10.0.5.100_
+Set _IP address_ to _10.0.5.100_
 
 Set _Subnet Mask_ to _255.255.255.0_
 
 Set _Default gateway_ to _10.0.5.2_
 
-Set _Prefered DNS server_ to _10.0.5.2_
+Set _Preferred DNS server_ to _10.0.5.2_
 
 Leave _Alternate DNS server_ *empty*
 
