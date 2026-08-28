@@ -72,14 +72,17 @@ Open up the Windows Client, and make an administrator account to start with (You
 
 Once logged in, rename the computer name (For this lab you used wks01-harrison)
 
-**Renaming:** _Settings > System > About > Rename this PC_
+**Renaming the Compute:** _Settings > System > About > Rename this PC_
 
 ## Adding a New Local Administrator
 
-Go into the Windows search bar, and enter _lusrmgr.msc_
+Go into the Windows search bar, and search _lusrmgr.msc_, and open the software
 
-Open the software, go to _Users_, _right-click_ and select _New User_
+Add a new user, which will server as the local administrator account
+
+**Adding a User:** _Users > Action > New User_
 
 Set a **username** (For this lab you used _harrison.amaral-loc_, with the _-loc_ indicating it's a local user)
 
-Set a **password** (Store this securely, it is **VERY** important)
+Set a **password** (Note down the password in a **secure password manager**)
+
