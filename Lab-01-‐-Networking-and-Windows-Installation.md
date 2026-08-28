@@ -115,3 +115,15 @@ Select _Internet Protocol Version 4 (TCP/IPv4)_
 Open _Properties_
 
 Toggle on both _Use the following IP address_ and _Use the following DNS server addresses_
+
+Set _IP adress_ to _10.0.5.100
+
+Set _Subnet Mask_ to _255.255.255.0_
+
+Set _Default gateway_ to _10.0.5.2_
+
+Set _Prefered DNS server_ to _10.0.5.2
+
+Leave _Alternate DNS server_ *empty*
+
+Click _OK_
