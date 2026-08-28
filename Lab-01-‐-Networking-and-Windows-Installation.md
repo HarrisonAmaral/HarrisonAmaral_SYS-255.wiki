@@ -145,3 +145,7 @@ Set the _Primary DNS_ to _8.8.8.8_
 Leave the _Secondary DNS_ **EMPTY**
 
 _Override DNS_ should be toggled to _true_
+
+Click _Next_ until you reach _Configure WAN Interface_
+
+In _Block RFC1918 Private Networks_, _Block private networks from entering via WAN_ should be toggled to _false_
