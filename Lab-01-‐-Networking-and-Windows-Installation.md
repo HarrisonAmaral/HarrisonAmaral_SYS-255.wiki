@@ -127,3 +127,21 @@ Set _Preferred DNS server_ to _10.0.5.2_
 Leave _Alternate DNS server_ **EMPTY**
 
 Click _OK_
+
+# Configuring the fw01 Gui
+
+Open your browser, and head to _10.0.5.2_
+
+Login under the _admin_ user (Default password is _pfsense_)
+
+Skip through the Wizard
+
+Set the _Hostname_ (You used fw01-harrison for this lab)
+
+Set the _Domain_ (You used harrison.local for this lab)
+
+Set the _Primary DNS_ to _8.8.8.8_
+
+Leave the _Secondary DNS_ **EMPTY**
+
+_Override DNS_ should be toggled to _true_
