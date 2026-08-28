@@ -1,6 +1,6 @@
 # Setting Up the Firewall
 
-**Cable the firewall to the proper networks**
+**Cable the firewall to the proper networks!**
 
 _net0_ is bridged to the **WAN**
 
@@ -64,6 +64,6 @@ Do **NOT** use HTTP for the protocol
 
 # Configuring the Windows Client
 
-**Cable the Windows client to the proper network**
+**Cable the Windows client to the proper network!**
 
 _net0_ is bridged to the **LAN**
