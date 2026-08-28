@@ -79,3 +79,5 @@ Once logged in, rename the computer name (For this lab you used wks01-harrison)
 Go into the Windows search bar, and enter _lusrmgr.msc_
 
 Open the software, go to _Users_, right-click and select _New User_
+
+Set the username (For this lab you used _firstname.lastname-loc_, with the _-loc_ indicating it's a local user)
