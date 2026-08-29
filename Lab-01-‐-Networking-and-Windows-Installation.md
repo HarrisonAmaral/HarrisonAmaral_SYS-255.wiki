@@ -158,8 +158,14 @@ Set the password for _admin_ (Note down the password in a **secure password mana
 
 # Interesting Tech Terms
 
-* pfSense: A free, open-source software used to secure networks. Unlike typical firewalls, pfsense is purely software, allowing consumers more flexibility with their hardware.
+* **pfSense**: A free, open-source software used to secure networks. Unlike typical firewalls, pfSense is purely software, allowing consumers more flexibility with their hardware. It's based on the FreeBSD operating system, while also utilizing a custom kernel.
+
+* **DNS Server**: A DNS server serves as a database that ties domains to IP addresses. The entire reason for its usage is that it makes navigation through the web significantly easier, as remembering domains is easier than remembering a 12 digit number. A very well know public DNS server is the Google public DNS server, which uses the 8.8.8.8 and 8.8.4.4 IP addresses.
+
+* **Administrator Accounts**: Administrator accounts are accounts that have the highest level of authority. While administrator accounts are important for managing systems, the power they hold also makes them a risk. If a threat actor were to gain access to an administrator account, they could cause irreparable damages.
 
 ### Sources
 
 https://www.pfsense.org/
+https://developers.google.com/speed/public-dns
+https://learn.microsoft.com/en-us/windows/security/identity-protection/access-control/local-accounts
