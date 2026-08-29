@@ -156,3 +156,10 @@ Click _System_ in the top left, and select _User Manager_
 
 Set the password for _admin_ (Note down the password in a **secure password manager**)
 
+# Interesting Tech Terms
+
+* pfSense: A free, open-source software used to secure networks. Unlike typical firewalls, pfsense is purely software, allowing consumers more flexibility with their hardware.
+
+### Sources
+
+https://www.pfsense.org/
