@@ -16,9 +16,9 @@ You will then be prompted with the option to rename the **WAN** (For this lab it
 
 You will then be prompted with the option to rename the **LAN** (For this lab it was renamed to vtnet1)
 
-# Setting Up Interface IP Addresses
+## Setting Up Interface IP Addresses
 
-## WAN
+### WAN
 
 Select the _Set interface(s) IP address_ option in the console by inputting **2**
 
@@ -40,7 +40,7 @@ Do **NOT** enable DHCP for the WAN
 
 Do **NOT** use HTTP for the protocol
 
-## LAN
+### LAN
 
 Select the _Set interface(s) IP address_ option in the console by inputting **2**
 
