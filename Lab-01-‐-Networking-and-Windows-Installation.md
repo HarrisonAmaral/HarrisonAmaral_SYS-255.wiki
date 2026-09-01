@@ -160,7 +160,11 @@ Click _System_ in the top left, and select _User Manager_
 
 Set the password for _admin_ (Note down the password in a **secure password manager**)
 
-DNS forwarding should be toggled to _true_
+_Network Interfaces_ should be set to _All_
+
+_Outgoing Network Interfaces_ should be set to _All_
+
+_DNS Query Forwarding_ should be toggled to _true_
 
 **DNS Forwarding**: _Services > DNS Resolving > DNS Query Forwarding_
 
