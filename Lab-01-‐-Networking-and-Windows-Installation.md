@@ -122,7 +122,7 @@ Set _Subnet Mask_ to _255.255.255.0_
 
 Set _Default gateway_ to _10.0.5.2_
 
-Set _Preferred DNS server_ to _?_
+Set _Preferred DNS server_ to _10.0.5.2_
 
 Leave _Alternate DNS server_ **EMPTY**
 
