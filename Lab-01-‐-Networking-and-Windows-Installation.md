@@ -140,7 +140,11 @@ Set the _Hostname_ (You used fw01-harrison for this lab)
 
 Set the _Domain_ (You used harrison.local for this lab)
 
-Set the _Primary DNS_ to _10.0.5.2_
+Set the _Primary DNS_ to _8.8.8.8_
+
+Add another DNS server
+
+Set the new DNS server to _1.1.1.1_
 
 Leave the _Secondary DNS_ **EMPTY**
 
