@@ -12,3 +12,4 @@ MX (**Mail Exchange**): Used to identify the **email** service for a **domain**
 SRV (**Service Locator**): Used to locate services such as **SIP servers**
 
 | test | test |
+|------|------|
