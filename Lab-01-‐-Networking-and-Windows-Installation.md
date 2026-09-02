@@ -168,6 +168,10 @@ _DNS Query Forwarding_ should be toggled to _true_
 
 **DNS Forwarding**: _Services > DNS Resolving > DNS Query Forwarding_
 
+# Troubleshooting
+
+
+
 # Interesting Tech Terms
 
 * **pfSense**: A free, open-source software used to secure networks. Unlike typical firewalls, pfSense is purely software, allowing consumers more flexibility with their hardware. It's based on the FreeBSD operating system, while also utilizing a custom kernel.
