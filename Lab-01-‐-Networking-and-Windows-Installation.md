@@ -186,9 +186,9 @@ Result 1: Successful ping
 
 Test 2: Ping _champlain.edu_ within _pfSense_ console to check for DNS connection
 
-Result 2: Successful ping
+Result 2: Unsuccessful ping
 
-Test 3: Checked if Windows Client had a network connection
+Solution: Set the pfSense _net0_ and _net1_ models to _Intel E1000_, then rebooted _pfSense_
 
 # Interesting Tech Terms
 
