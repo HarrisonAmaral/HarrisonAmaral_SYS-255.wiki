@@ -170,11 +170,17 @@ _DNS Query Forwarding_ should be toggled to _true_
 
 # Troubleshooting
 
-**Problem:** Could not consistently get DNS to work
+### Inconsistent DNS
 
-**Steps:**
+**Steps**
 
-Che
+Test 1: Checked if _pfSense_ had a connect connect by ping via IP address
+
+Result 1: Successful ping
+
+Test 2: Checked if _pfSense_ had a proper connection to DNS via pinging a domain name
+
+Result 2: Successful ping
 
 # Interesting Tech Terms
 
