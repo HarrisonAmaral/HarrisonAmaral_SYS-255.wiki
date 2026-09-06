@@ -29,3 +29,15 @@ Using the default password given for the _Administrator_ account would result in
 * Initiated a VM rest from within Proxmox
 
 **Result:** No change
+
+* Attempted a blank password attempt
+
+**Result:** Nothing
+
+* Attempted to rest the password
+
+**Result:** I need to insert a drive, which I can not do
+
+* Checked the VM settings for any possible way to restart Windows
+
+**Result:** Take a guess
