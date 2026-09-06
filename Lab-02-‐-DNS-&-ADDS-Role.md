@@ -44,4 +44,4 @@ Using the default password given for the _Administrator_ account would result in
 
 * Shutdown the VM to try tomorrow
 
-**Result:** 
+-**Result:** 
