@@ -2,7 +2,7 @@
 
 Start _ad01_ and open up the console
 
-Login under the default _Administrator_ account (Default password ~~is~~ Ch@mpl@1n!26)
+Login under the default _Administrator_ account (Default password ~~is~~ should be Ch@mpl@1n!26)
 
 # Troubleshooting
 
