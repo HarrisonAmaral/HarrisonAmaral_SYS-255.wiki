@@ -2,4 +2,4 @@
 
 Start _ad01_ and open up the console
 
-Login under the default _Administrator_ account (The default password fo
+Login using the default _Administrator_ account (Default password is Ch@mpl@1n!26)
