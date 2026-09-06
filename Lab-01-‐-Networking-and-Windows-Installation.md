@@ -196,7 +196,7 @@ Test 1: Pinged _8.8.8.8_ within _wks01_ console to check for network connection
 
 Result 1: Successful ping
 
-Test 2: Ping _champlain.edu_ within _wks01_ console to check for DNS connection
+Test 2: Pinged _champlain.edu_ within _wks01_ console to check for DNS connection
 
 Result 2: Unsuccessful ping
 
