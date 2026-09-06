@@ -26,7 +26,7 @@ Using the default password given for the _Administrator_ account would result in
 
   * **Result:** No change
 
-* Initiated a VM rest from within Proxmox
+* Initiated a VM reset from within Proxmox
 
   * **Result:** No change
 
@@ -34,9 +34,9 @@ Using the default password given for the _Administrator_ account would result in
 
   * **Result:** Nothing
 
-* Attempted to rest the password
+* Attempted to reset the password
 
-  * **Result:** I need to insert a drive, which I can not do
+  * **Result:** I need to insert a drive, which I cannot do
 
 * Checked the VM settings for any possible way to restart Windows
 
