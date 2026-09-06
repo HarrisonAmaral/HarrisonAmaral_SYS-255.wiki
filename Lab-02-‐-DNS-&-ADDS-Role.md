@@ -14,14 +14,14 @@ Using the default password given for the _Administrator_ account would result in
 
 ### Attempted Solutions
 
-Attempted to login using the _wks01_ local administrator password
+* Attempted to login using the _wks01_ local administrator password
 
 **Result:** Incorrect password
 
-Attempted to use slightly altered variants of the default password
+* Attempted to use slightly altered variants of the default password
 
 **Result:** All were incorrect passwords
 
-Attempted a hard reset
+* Attempted a hard reset
 
 **Result:** No change
