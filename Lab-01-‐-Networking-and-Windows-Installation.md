@@ -2,9 +2,17 @@
 
 **Cable the firewall to the proper networks!**
 
-_net0_ is bridged to the **WAN**
+### net0
 
-_net1_ is bridged to the **LAN**
+Set _Bridge_ to **WAN**
+
+Set _Model_ to **Intel E1000**
+
+### net1
+
+Set _Bridge_ to **LAN**
+
+Set _Model_ to **Intel E1000**
 
 # Assigning Interface
 
@@ -172,15 +180,15 @@ _DNS Query Forwarding_ should be toggled to _true_
 
 ### Inconsistent DNS
 
-**Steps**
-
-Test 1: Checked if _pfSense_ had a connect connect by ping via IP address
+Test 1: Pinged _8.8.8.8_ within _pfSense_ console to check for network connection
 
 Result 1: Successful ping
 
-Test 2: Checked if _pfSense_ had a proper connection to DNS via pinging a domain name
+Test 2: Ping _champlain.edu_ within _pfSense_ console to check for DNS connection
 
 Result 2: Successful ping
+
+Test 3: Checked if Windows Client had a network connection
 
 # Interesting Tech Terms
 
