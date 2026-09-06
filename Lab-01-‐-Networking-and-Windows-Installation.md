@@ -178,7 +178,7 @@ _DNS Query Forwarding_ should be toggled to _true_
 
 # Troubleshooting
 
-### Inconsistent DNS
+### pfSense Couldn't Connect with DNS
 
 Test 1: Pinged _8.8.8.8_ within _pfSense_ console to check for network connection
 
@@ -188,7 +188,19 @@ Test 2: Ping _champlain.edu_ within _pfSense_ console to check for DNS connectio
 
 Result 2: Unsuccessful ping
 
-Solution: Set the pfSense _net0_ and _net1_ models to _Intel E1000_, then rebooted _pfSense_
+**Solution**: Set the pfSense _net0_ and _net1_ models to _Intel E1000_, then rebooted _pfSense_
+
+### Windows Client Couldn't Connect with DNS
+
+Test 1: Pinged _8.8.8.8_ within _wks01_ console to check for network connection
+
+Result 1: Successful ping
+
+Test 2: Ping _champlain.edu_ within _wks01_ console to check for DNS connection
+
+Result 2: Unsuccessful ping
+
+**Solution**: Accessed the pfSense GUI, and added _1.1.1.1_ as another usable DNS server
 
 # Interesting Tech Terms
 
