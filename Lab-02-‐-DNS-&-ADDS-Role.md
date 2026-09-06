@@ -16,31 +16,31 @@ Using the default password given for the _Administrator_ account would result in
 
 * Attempted to login using the _wks01_ local administrator password
 
-**Result:** Incorrect password
+  * **Result:** Incorrect password
 
 * Attempted to use slightly altered variants of the default password
 
-**Result:** All were incorrect passwords
+  * **Result:** All were incorrect passwords
 
 * Initiated a hard reset from within the ad01 console
 
-**Result:** No change
+  * **Result:** No change
 
 * Initiated a VM rest from within Proxmox
 
-**Result:** No change
+  * **Result:** No change
 
 * Attempted a blank password attempt
 
-**Result:** Nothing
+  * **Result:** Nothing
 
 * Attempted to rest the password
 
-**Result:** I need to insert a drive, which I can not do
+  * **Result:** I need to insert a drive, which I can not do
 
 * Checked the VM settings for any possible way to restart Windows
 
-**Result:** Take a good ass guess
+  * **Result:** Take a good ass guess
 
 * Shutdown the VM to try tomorrow
 
