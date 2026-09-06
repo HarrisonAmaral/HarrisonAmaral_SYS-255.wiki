@@ -40,4 +40,4 @@ Using the default password given for the _Administrator_ account would result in
 
 * Checked the VM settings for any possible way to restart Windows
 
-**Result:** Take a guess
+**Result:** Take a good ass guess
