@@ -22,6 +22,10 @@ Using the default password given for the _Administrator_ account would result in
 
 **Result:** All were incorrect passwords
 
-* Attempted a hard reset
+* Initiated a hard reset from within the ad01 console
+
+**Result:** No change
+
+* Initiated a VM rest from within Proxmox
 
 **Result:** No change
