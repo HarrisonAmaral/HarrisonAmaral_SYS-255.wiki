@@ -170,7 +170,11 @@ _DNS Query Forwarding_ should be toggled to _true_
 
 # Troubleshooting
 
+**Problem:** Could not consistently get DNS to work
 
+**Steps:**
+
+Che
 
 # Interesting Tech Terms
 
