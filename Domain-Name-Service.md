@@ -36,17 +36,3 @@ Select _New Zone_
 Use the default configurations for everything except the _Network ID_
 
 _Network ID_ should be set to the _Network Zone_, which is the range of IP addresses used within the zone
-
-# Adding a Workstation to the Domain
-
-Open _Settings_
-
-Click _Advanced System Settings_
-
-Open the _Computer Name_ tab
-
-Open the _Change..._ window
-
-Enter the domain you want to add the workstation to
-
-Enter a domain administrator's credentials to allow the request
