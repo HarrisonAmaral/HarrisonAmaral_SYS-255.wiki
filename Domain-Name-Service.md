@@ -1,7 +1,7 @@
 ## Record Types
 A (**Address Record**): Used to resolve a name to an **IPv4 address**
 
-AAAA (**Address Record**): Used to resolve a name to an **IPv6 address*
+AAAA (**Address Record**): Used to resolve a name to an **IPv6 address**
 
 CNAME (**Canonical Name Record**): Used to **alias** one name to another
 
