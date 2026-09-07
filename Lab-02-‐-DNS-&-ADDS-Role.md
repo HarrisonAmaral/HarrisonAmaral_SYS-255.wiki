@@ -6,6 +6,8 @@ Login under the default _Administrator_ account (For this lab the default passwo
 
 Set the password for _Administrator_ (Note down the password in a **secure password manager**)
 
+Once logged in, update the computer name (For this lab you used _ad01-harrison_)
+
 ### Configuring the Network
 
 Open up the _run dialog box_ through the _Windows+R_ hotkey
