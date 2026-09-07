@@ -100,3 +100,9 @@ Open _Active Directory Users and Computers_
 
 Create necessary users, and add them to their respective groups (Do **NOT** use shared administrator accounts, separate accounts allow for accountability)
 
+# Joining Workstations to the Domain
+
+Open up _Computer Name/Domain Changes_
+
+**Computer Name/Domain Changes:** _Settings > Advanced System Settings > Computer Name > Change..._
+
