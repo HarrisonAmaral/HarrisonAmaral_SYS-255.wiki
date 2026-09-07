@@ -93,3 +93,10 @@ _Right-Click_ the root domain, and select _New Host_ (This will start the creati
 Create records for devices within the domain (This record will be used for DNS records, meaning pinging the set name will return the set IP)
 
 For each record, _Create associated pointer record_ should be toggled _ON_
+
+# Create Named Domain Users
+
+Open _Active Directory Users and Computers_
+
+Create necessary users, and add them to their respective groups (Do **NOT** use shared administrator accounts, separate accounts allow for accountability)
+
