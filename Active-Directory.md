@@ -28,5 +28,8 @@ Set the root domain
 
 Click _Install_
 
+Set a _Directory Service Restore Mode_ password
 
+Use the default configurations for the rest of the wizard
 
+Click install
