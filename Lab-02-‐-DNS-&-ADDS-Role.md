@@ -10,7 +10,7 @@ Set the password for _Administrator_ (Note down the password in a **secure passw
 
 Once logged in, update the computer name (For this lab you used _ad01-harrison_)
 
-## Configuring the Network
+# Configuring the Network
 
 Open up the _run dialog box_ through the _Windows+R_ hotkey
 
@@ -38,7 +38,7 @@ Leave _Alternate DNS server_ **EMPTY**
 
 Click _OK_
 
-## Adding ADDS Roles
+# Adding ADDS Roles
 
 Open up _Server Manager_
 
