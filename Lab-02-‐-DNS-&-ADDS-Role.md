@@ -1,5 +1,7 @@
 # Configuring Active Directory
 
+**Cable 
+
 Start _ad01_ and open up the console
 
 Login under the default _Administrator_ account (For this lab the default password was Ch@mpl@1n!25)
@@ -35,3 +37,27 @@ Set _Preferred DNS server_ to _10.0.5.2_
 Leave _Alternate DNS server_ **EMPTY**
 
 Click _OK_
+
+### Adding ADDS Roles
+
+Open up _Server Manager_
+
+Open the _Manage_ drop down, the select _Add Roles and Features_
+
+Use the default configuration up until _Server Roles_
+
+Within the _Server Roles_ tab, select _Active Directory Domain Services_, and add the feature
+
+Use the default configurations for the rest
+
+Back in the _Server Manager_, the notifications tab will have a warning
+
+From the tab, you can click _Promote this server to a domain controller_ to promote the server to open the _ADDS Configuration Wizard_
+
+Select _Add a new forest_, and set the Root domain name (For this lab you used harrison.local)
+
+Click install
+
+After the installation, you will be allowed to input a DSRM password (This password is used to recover the directory in the case of an error)
+
+Set a DSRM password (Note down the password in a **secure password manager**)
