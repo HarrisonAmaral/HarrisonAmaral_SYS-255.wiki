@@ -61,3 +61,35 @@ Click install
 After the installation, you will be allowed to input a DSRM password (This password is used to recover the directory in the case of an error)
 
 Set a DSRM password (Note down the password in a **secure password manager**)
+
+Use the default configurations for the rest
+
+Click install
+
+The client should then reboot
+
+You can now login using the active directory administrator user (Uses the same password as the default _Administrator_ user)
+
+When you log back in, the _Preferred DNS Server_ should be _127.0.0.1_ (This is the active directory pointing back at itself, I.E. using itself as the DNS)
+
+# Add DNS Address and Pointer Records
+
+Open _DNS Manager_
+
+## Pointer Records
+
+_Right-Click_ on _Reverse Lookup Zones_, and select _New Zone_
+
+Use the default configurations for all except the _Network ID_
+
+Set the _Network ID_ to the LAN (For this lab it was 10.0.5._)
+
+## Address Records
+
+Expand the _Forward Lookup Zones_ tab, and find the new root domain (For this lab it was harrison.local)
+
+_Right-Click_ the root domain, and select _New Host_ (This will start the creation of an **Address Record**)
+
+Create records for devices within the domain (This record will be used for DNS records, meaning pinging the set name will return the set IP)
+
+For each record, _Create associated pointer record_ should be toggled _ON_
