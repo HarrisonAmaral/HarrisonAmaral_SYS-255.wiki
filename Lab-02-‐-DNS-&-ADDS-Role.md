@@ -1,6 +1,6 @@
 # Configuring Active Directory
 
-**Cable 
+**Cable the VM!**
 
 Start _ad01_ and open up the console
 
