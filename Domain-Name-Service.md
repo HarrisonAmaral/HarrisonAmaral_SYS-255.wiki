@@ -1,4 +1,4 @@
-## Record Types
+# Record Types
 A (**Address Record**): Used to resolve a name to an **IPv4 address**
 
 AAAA (**Address Record**): Used to resolve a name to an **IPv6 address**
