@@ -4,4 +4,32 @@ Start _ad01_ and open up the console
 
 Login under the default _Administrator_ account (For this lab the default password was Ch@mpl@1n!25)
 
-Set a new password
+Set the password for _Administrator_ (Note down the password in a **secure password manager**)
+
+### Configuring the Network
+
+Open up the _run dialog box_ through the _Windows+R_ hotkey
+
+Enter _ncpa.cpl_ and click _OK_
+
+Select _Ethernet_
+
+Open _Properties_
+
+Select _Internet Protocol Version 4 (TCP/IPv4)_
+
+Open _Properties_
+
+Toggle on both _Use the following IP address_ and _Use the following DNS server addresses_
+
+Set _IP address_ to _10.0.5.5_
+
+Set _Subnet Mask_ to _255.255.255.0_
+
+Set _Default gateway_ to _10.0.5.2_
+
+Set _Preferred DNS server_ to _10.0.5.2_
+
+Leave _Alternate DNS server_ **EMPTY**
+
+Click _OK_
