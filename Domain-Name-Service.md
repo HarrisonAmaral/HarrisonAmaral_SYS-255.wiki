@@ -11,3 +11,28 @@ MX (**Mail Exchange**): Used to identify the **email** service for a **domain**
 
 SRV (**Service Locator**): Used to locate services such as **SIP servers**
 
+# Create an Address Record
+
+Open _DNS Manager_
+
+Expand _Forward Lookup Zones_
+
+_Right-Click_ the domain you want to add the record to
+
+Set the name that should be tied to the IP address
+
+Set the IP address
+
+Toggling _Create associated pointer record_ with automatically create a pointer record for the address record
+
+# Create a Pointer Record
+
+Open _DNS Manager_
+
+_Right-Click_ on _Reverse Lookup Zones_
+
+Select _New Zone_
+
+Use the default configurations for everything except the _Network ID_
+
+_Network ID_ should be set to the _Network Zone_, which is the range of IP addresses used within the zone
