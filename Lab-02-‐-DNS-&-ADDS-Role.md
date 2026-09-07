@@ -100,6 +100,8 @@ Open _Active Directory Users and Computers_
 
 Create necessary users, and add them to their respective groups (Do **NOT** use shared administrator accounts, separate accounts allow for accountability)
 
+The group for administrator within the domain is _Domain Admins_
+
 # Joining Workstations to the Domain
 
 Open up _Computer Name/Domain Changes_
