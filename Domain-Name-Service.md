@@ -3,7 +3,7 @@ A (**Address Record**): Used to resolve a name to an **IPv4 address**
 
 AAAA (**Address Record**): Used to resolve a name to an **IPv6 address**
 
-CNAME (**Canonical Name Record**): Used to **alias** one name to another
+CNAME (**Canonical Name Record**): Used to **alias** one name to another (Used for sub-domains)
 
 PTR (**Pointer Record**): Used to resolve **IPv4 address** to a name (inverse query)
 
