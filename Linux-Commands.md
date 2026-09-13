@@ -44,6 +44,10 @@ Removes an empty directory
 
 Moves a file to a new directory
 
+`cp <file> <new-directory>`
+
+Copies a file to a new location
+
 `sudo <command>`
 
 Run a command using _root_ privileges
