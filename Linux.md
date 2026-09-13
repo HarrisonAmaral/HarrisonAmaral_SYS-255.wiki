@@ -1,16 +1,18 @@
-# Commands
+# Basic Commands
 
-### _clear_
+`clear`
 
 Clears the terminal
 
-### _nmcli_
+`systemctl restart network`
+
+Restarts the network
 
 `nmcli [OPTIONS] OBJECT {COMMAND/HELP}`
 
 The command for the _Network Manager Command Line Interface_
 
-### _nmtui_
+`nmtui`
 
 The GUI version of _nmcli_
 
