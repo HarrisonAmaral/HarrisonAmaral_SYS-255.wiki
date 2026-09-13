@@ -41,3 +41,14 @@ Outputs the hostname
 `nmcli general hostname <new-hostname>`
 
 Sets a new hostname
+
+# User Commands
+
+`useradd <username>`
+
+Adds a new user using the designated username
+
+`passwd <user>`
+
+Starts the process of setting a new password for the designated user
+
