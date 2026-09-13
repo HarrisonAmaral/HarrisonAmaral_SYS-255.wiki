@@ -1,5 +1,9 @@
 # Commands
 
+### _clear_
+
+Clears the terminal
+
 ### _nmcli_
 
 **Format:** `nmcli [OPTIONS] OBJECT {COMMAND/HELP}`
