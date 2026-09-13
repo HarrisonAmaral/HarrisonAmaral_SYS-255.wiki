@@ -32,9 +32,13 @@ Lists the current directory's contents
 
 Creates a new directory given the name under the _home_ directory
 
-`rm <file/directory>`
+`rm <file>`
 
-Removes a file or directory
+Removes a file
+
+`rmdir <directory>`
+
+Removes an empty directory
 
 `mv <file> <new-directory>`
 
