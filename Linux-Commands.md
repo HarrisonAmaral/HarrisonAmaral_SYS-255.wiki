@@ -40,13 +40,17 @@ Run a command using _root_ privileges
 
 Become the _root_ user for an extended time
 
-`groups`
-
-Outputs the groups the current user is apart of
-
 `history`
 
 Outputs the command history
+
+`grep [OPTIONS] <file>`
+
+Searches for specific text within a file
+
+`find <directory> <criteria>`
+
+Searches the directory for files following the given criteria
 
 `ssh <user>@<host>`
 
@@ -107,3 +111,7 @@ Modifies the designated user's properties
 `usermod -l <new-username> <old-username>`
 
 Changes the designated user's username to a new username
+
+`groups`
+
+Outputs the groups the current user is apart of
