@@ -36,6 +36,10 @@ Creates a new directory given the name under the _home_ directory
 
 Removes a file or directory
 
+`mv <file> <new-directory>`
+
+Moves a file to a new directory
+
 `sudo <command>`
 
 Run a command using _root_ privileges
