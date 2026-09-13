@@ -12,7 +12,7 @@ Configure the network and _hostname_ (Use the nmcli command, more detail on _Lin
 
 Make sure to set the method to _manual_, the DHCP can't really ask itself for it's own info
 
-Add a privileged user
+Add a privileged user (Use user commands, more detail on _Linux Commands_ page)
 
 Add the user to the _wheel_ group (Group for administrators)
 
