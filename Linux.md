@@ -8,4 +8,8 @@ Clears the terminal
 
 **Format:** `nmcli [OPTIONS] OBJECT {COMMAND/HELP}`
 
-<img width="703" height="370" alt="image" src="https://github.com/user-attachments/assets/cdf7df24-1063-4822-812d-3c71167dae16" />
+The command for the _Network Manager Command Line Interface_
+
+### _nmtui_
+
+The GUI version of _nmcli_
