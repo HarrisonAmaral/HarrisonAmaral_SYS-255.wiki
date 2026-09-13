@@ -44,7 +44,7 @@ Sets a new hostname
 
 # User Commands
 
-`useradd <username>`
+`useradd [OPTIONS] <user>`
 
 Adds a new user using the designated username
 
@@ -52,3 +52,10 @@ Adds a new user using the designated username
 
 Starts the process of setting a new password for the designated user
 
+`usermod [OPTIONS] <user>`
+
+Modifies the designated user's properties
+
+`usermod -l <new-username> <old-username>`
+
+Changes the designated user's username to a new username
