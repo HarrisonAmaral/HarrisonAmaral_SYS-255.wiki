@@ -8,9 +8,49 @@ Clears the terminal
 
 Outputs the **active** IP configurations
 
-`systemctl restart NetworkManager`
+`pwd`
 
-Restarts the network
+Outputs the current directory
+
+`cd <directory>`
+
+Navigate to the designated directory
+
+`cd ..`
+
+Navigate backwards one directory
+
+`cd ~`
+
+Navigate back to the _home_ directory
+
+`ls`
+
+Lists the current directory's contents
+
+`mkdir <directory-name>`
+
+Creates a new directory given the name under the _home_ directory
+
+`sudo <command>`
+
+Run a command using _root_ privileges
+
+`sudo -i`
+
+Become the _root_ user for an extended time
+
+`groups`
+
+Outputs the groups the current user is apart of
+
+`history`
+
+Outputs the command history
+
+`ssh <user>@<host>`
+
+Starts a remote ssh session on the given host using the given user
 
 `nmcli [OPTIONS] OBJECT {COMMAND/HELP}`
 
@@ -20,9 +60,9 @@ The command for the _Network Manager Command Line Interface_
 
 The GUI version of _nmcli_
 
-`ssh <user>@<host>`
+`systemctl restart NetworkManager`
 
-Starts a remote ssh session on the designated host using the given user
+Restarts the network
 
 # nmcli Commands
 
