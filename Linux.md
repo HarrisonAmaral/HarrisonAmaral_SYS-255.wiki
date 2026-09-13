@@ -34,6 +34,10 @@ Shows the designated connection's properties
 
 Sets the connection's designated property's value to a new value
 
+`nmcli connection up <connection-name>`
+
+Activates the designated connection using the current properties, or restarts it using newly changed properties
+
 `nmcli general hostname`
 
 Outputs the hostname
