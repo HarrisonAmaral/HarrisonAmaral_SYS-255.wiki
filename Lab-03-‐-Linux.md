@@ -11,3 +11,5 @@ Configure the network and _hostname_ (Make sure to set the method to _manual_, t
 Add a privileged user
 
 Add the user to the _wheel_ group (Group for administrators)
+
+Add _dhcp01-harrison_ to the DNS records
