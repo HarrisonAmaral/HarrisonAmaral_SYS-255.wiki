@@ -6,7 +6,7 @@ Clears the terminal
 
 `ip address`
 
-Outputs the _active_ IP configurations
+Outputs the **active** IP configurations
 
 `systemctl restart NetworkManager`
 
