@@ -20,6 +20,10 @@ The command for the _Network Manager Command Line Interface_
 
 The GUI version of _nmcli_
 
+`ssh <user>@<host>`
+
+Starts a remote ssh session on the designated host using the given user
+
 # nmcli Commands
 
 `nmcli connection show`
