@@ -22,4 +22,8 @@ Shows all current active and inactive connections
 
 `nmcli connection show <connection-name>`
 
-Shows the designated connection's configurations
+Shows the designated connection's properties
+
+`nmcli connection modify <connection-name> <property> <new-value>`
+
+Sets the connection's designated property's value to a new value
