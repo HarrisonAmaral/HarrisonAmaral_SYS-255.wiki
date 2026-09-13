@@ -32,6 +32,10 @@ Lists the current directory's contents
 
 Creates a new directory given the name under the _home_ directory
 
+`rm <file/directory>`
+
+Removes a file or directory
+
 `sudo <command>`
 
 Run a command using _root_ privileges
