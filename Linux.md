@@ -4,7 +4,11 @@
 
 Clears the terminal
 
-`systemctl restart network`
+`ip address`
+
+Outputs the _active_ IP configurations
+
+`systemctl restart NetworkManager`
 
 Restarts the network
 
