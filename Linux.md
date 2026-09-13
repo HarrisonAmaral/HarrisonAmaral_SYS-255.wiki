@@ -13,3 +13,13 @@ The command for the _Network Manager Command Line Interface_
 ### _nmtui_
 
 The GUI version of _nmcli_
+
+# nmcli Commands
+
+`nmcli connection show`
+
+Shows all current active and inactive connections
+
+`nmcli connection show <connection-name>`
+
+Shows the designated connection's configurations
