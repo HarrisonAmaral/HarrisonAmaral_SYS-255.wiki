@@ -52,6 +52,10 @@ Searches for specific text within a file
 
 Searches the directory for files following the given criteria
 
+`yum install <software>`
+
+Installs the designated software, with _yum_ telling it to install all other needed software for it
+
 `ssh <user>@<host>`
 
 Starts a remote ssh session on the given host using the given user
