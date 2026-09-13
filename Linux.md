@@ -2,7 +2,7 @@
 
 ### _nmcli_
 
-**Format:** _nmcli [OPTIONS] OBJECT {COMMAND/HELP}_
+**Format:** `nmcli [OPTIONS] OBJECT {COMMAND/HELP}`
 
 
 
