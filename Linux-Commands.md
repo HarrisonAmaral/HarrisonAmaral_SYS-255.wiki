@@ -112,7 +112,7 @@ Starts the process of setting a new password for the designated user
 
 Modifies the designated user's properties
 
-`deluser [OPTIONS] <user>`
+`userdel [OPTIONS] <user>`
 
 Deletes a user
 
