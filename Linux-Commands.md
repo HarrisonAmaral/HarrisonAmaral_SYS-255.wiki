@@ -68,6 +68,10 @@ Searches for specific text within a file
 
 Searches the directory for files following the given criteria
 
+`whoami`
+
+Outputs the user for the current session
+
 `yum install <software>`
 
 Installs the designated software, with _yum_ telling it to install all other needed software for it
