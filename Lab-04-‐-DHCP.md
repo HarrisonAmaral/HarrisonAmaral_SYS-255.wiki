@@ -67,3 +67,7 @@ Start the _dhcpd_ service
 # Configure the Firewall
 
 Configure the firewall to allow _dhcp-service_ packets
+
+`firewall-cmd --add-service=dhcp --permanent`
+
+**_--permanent_ keeps the firewall configuration persistent through reboots!**
