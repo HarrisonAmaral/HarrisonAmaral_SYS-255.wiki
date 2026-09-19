@@ -4,5 +4,18 @@ Start editing the _sshd_config_ file, located at _/etc/ssh/sshd_config/_
 
 **How to Configure**
 
-`DenyUsers User1 User2`
+`DenyUsers <user> <user>`
 
+Denies users to login through _ssh_
+
+`AllowUsers <user> <user>`
+
+Permits users to login through _ssh_
+
+`DenyGroups <user> <user>`
+
+Denies groups to login through _ssh_
+
+`AllowGroups <user> <user>`
+
+Permits groups to login through _ssh_
