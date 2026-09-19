@@ -144,11 +144,15 @@ Changes the designated user's username to a new username
 
 Outputs the groups the current user is apart of
 
-# Important Directories
+# Important Files/Directories
 
 `/etc/passwd`
 
 Configuration file for user configurations
+
+`/etc/ssh/sshd_config`
+
+Configuration file for the ssh daemon, more in [Lab 04 | DHCP](url)
 
 `systemctl reload sshd`
 
