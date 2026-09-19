@@ -143,3 +143,9 @@ Changes the designated user's username to a new username
 `groups`
 
 Outputs the groups the current user is apart of
+
+# Important Directories
+
+`/etc/passwd/`
+
+Configuration file for user configurations
