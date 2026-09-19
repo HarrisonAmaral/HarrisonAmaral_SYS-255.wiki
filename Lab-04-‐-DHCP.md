@@ -32,4 +32,4 @@ Reloads the ssh daemon with the current configuration file
 
 # Setting Up DHCP
 
-Install _dhcp-server_ using the _dnf update mananger_
+Install _dhcp-server_ using the _dnf update manager_
