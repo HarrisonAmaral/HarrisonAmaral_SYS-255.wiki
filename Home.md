@@ -12,3 +12,5 @@ Make pointer and address **records**!
 
 Use **--permanent** when making **firewall** configurations!
 
+**Restart services** after configurations!
+
