@@ -82,6 +82,18 @@ Installs the designated software using the _dnf update manager_
 
 `ssh <user>@<host>`
 
+`systemctl <option> <service>'
+
+Starts, stops, and statuses services
+
+`systemctl enable <service>`
+
+Enables a service to start on boot
+
+`firewall-cmd --list-all`
+
+Lists the firewall configurations
+
 Starts a remote ssh session on the given host using the given user
 
 `nmcli [OPTIONS] OBJECT {COMMAND/HELP}`
@@ -91,14 +103,6 @@ The command for the _Network Manager Command Line Interface_
 `nmtui`
 
 The GUI version of _nmcli_
-
-`systemctl <option> <service>'
-
-Starts, stops, and statuses services
-
-`systemctl enable <service>`
-
-Enables a service to start on boot
 
 `systemctl restart NetworkManager`
 
