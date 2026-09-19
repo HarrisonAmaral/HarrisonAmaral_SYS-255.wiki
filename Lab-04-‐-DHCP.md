@@ -28,9 +28,7 @@ Permits groups to login through _ssh_
 
 Outputs any found configuration errors with the _sshd_config_ file
 
-`systemctl reload sshd`
-
-Reloads the ssh daemon with the current configuration file
+Reload the _sshd_ service
 
 # Setting Up DHCP
 
@@ -58,3 +56,5 @@ For this lab you set options for:
 * domain-name
 * domain-name-servers
 * range
+
+Start the _dhcp_ service
