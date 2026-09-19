@@ -66,3 +66,4 @@ Start the _dhcpd_ service
 
 # Configure the Firewall
 
+Configure the firewall to allow _dhcp-service_ packets
