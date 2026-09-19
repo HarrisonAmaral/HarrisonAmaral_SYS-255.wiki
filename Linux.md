@@ -156,4 +156,4 @@ Configuration file for the ssh daemon, more in [Lab 04 | DHCP](https://github.co
 
 `systemctl reload sshd`
 
-Reloads the sshd to use the current _sshd_config_ file configurations
+Reloads the ssh daemon with the current configuration file
