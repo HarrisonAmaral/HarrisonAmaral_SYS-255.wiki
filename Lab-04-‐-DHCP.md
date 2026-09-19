@@ -38,6 +38,10 @@ Install _dhcp-server_ using the _dnf update manager_
 
 Make a backup of `/etc/dhcp/dhcpd_config` named _dhcpd_config.bak_
 
+Edit the original file to configure the _dhcp daemon_
+
+**Configuring:**
 ```
-test
+subnet <subnet> netmask <netmask> {
+> test
 ```
