@@ -55,4 +55,6 @@ For this lab you set options for:
 
 * routers
 * subnet-mask
-* 
+* domain-name
+* domain-name-servers
+* range
