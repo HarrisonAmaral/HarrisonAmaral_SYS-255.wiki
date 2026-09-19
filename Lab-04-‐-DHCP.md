@@ -43,5 +43,8 @@ Edit the original file to configure the _dhcp daemon_
 **Configuring:**
 ```
 subnet <subnet> netmask <netmask> {
-> test
+   <option 1>;
+   <option 2>;
+   <option 3>;
+}
 ```
