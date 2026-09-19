@@ -1,5 +1,9 @@
-### Steps When Adding a Device to the Domain
+# Important Reminders!
 
-1. **Cable** the device
-3. **Configure** the network
-4. Add it to the **domain**
+**Cable** the device!
+
+**Configure** the network!
+
+Add it to the **domain**!
+
+**Enable** services to **start on boot**!
