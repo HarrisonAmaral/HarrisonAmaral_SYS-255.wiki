@@ -92,13 +92,17 @@ The command for the _Network Manager Command Line Interface_
 
 The GUI version of _nmcli_
 
-`systemctl restart NetworkManager`
-
-Restarts the network
-
 `systemctl <option> <service>'
 
 Starts, stops, and statuses services
+
+`systemctl enable <service>`
+
+Enables a service to start on boot
+
+`systemctl restart NetworkManager`
+
+Restarts the network
 
 # nmcli Commands
 
