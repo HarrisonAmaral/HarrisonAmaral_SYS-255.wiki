@@ -96,9 +96,9 @@ The GUI version of _nmcli_
 
 Restarts the network
 
-`systemctl reload sshd`
+`systemctl <option> <service>'
 
-Reloads the ssh daemon with the current configuration file
+Starts, stops, and statuses services
 
 # nmcli Commands
 
