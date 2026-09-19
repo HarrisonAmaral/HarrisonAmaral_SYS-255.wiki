@@ -76,6 +76,10 @@ Outputs the user for the current session
 
 Installs the designated software, with _yum_ telling it to install all other needed software for it
 
+`dnf install <software>`
+
+Installs the designated software using the _dnf update manager_
+
 `ssh <user>@<host>`
 
 Starts a remote ssh session on the given host using the given user
@@ -91,6 +95,10 @@ The GUI version of _nmcli_
 `systemctl restart NetworkManager`
 
 Restarts the network
+
+`systemctl reload sshd`
+
+Reloads the ssh daemon with the current configuration file
 
 # nmcli Commands
 
@@ -153,7 +161,3 @@ Configuration file for user configurations
 `/etc/ssh/sshd_config`
 
 Configuration file for the ssh daemon, more in [Lab 04 | DHCP](https://github.com/HarrisonAmaral/HarrisonAmaral_SYS-255/wiki/Lab-04-%E2%80%90-DHCP)
-
-`systemctl reload sshd`
-
-Reloads the ssh daemon with the current configuration file
