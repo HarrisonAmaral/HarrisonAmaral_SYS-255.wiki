@@ -146,6 +146,10 @@ Outputs the groups the current user is apart of
 
 # Important Directories
 
-`/etc/passwd/`
+`/etc/passwd`
 
 Configuration file for user configurations
+
+`systemctl reload sshd`
+
+Reloads the sshd to use the current _sshd_config_ file configurations
