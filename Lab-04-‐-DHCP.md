@@ -57,4 +57,4 @@ For this lab you set options for:
 * domain-name-servers
 * range
 
-Start the _dhcp_ service
+Start the _dhcpd_ service
