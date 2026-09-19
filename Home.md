@@ -10,3 +10,5 @@ Make pointer and address **records**!
 
 **Enable** services to **start on boot**!
 
+Use **--permanent** when making **firewall** configurations!
+
