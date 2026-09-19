@@ -152,7 +152,7 @@ Configuration file for user configurations
 
 `/etc/ssh/sshd_config`
 
-Configuration file for the ssh daemon, more in [Lab 04 | DHCP](url)
+Configuration file for the ssh daemon, more in [Lab 04 | DHCP](https://github.com/HarrisonAmaral/HarrisonAmaral_SYS-255/wiki/Lab-04-%E2%80%90-DHCP)
 
 `systemctl reload sshd`
 
