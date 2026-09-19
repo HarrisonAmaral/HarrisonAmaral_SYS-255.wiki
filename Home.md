@@ -6,4 +6,7 @@
 
 Add it to the **domain**!
 
+Make pointer and address **records**!
+
 **Enable** services to **start on boot**!
+
