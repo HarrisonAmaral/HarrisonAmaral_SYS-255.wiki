@@ -1,6 +1,8 @@
 # Disabling Administrator _ssh_ Priveliges
 
-Edit the `/etc/ssh/sshd_config` file, add lines to add configurations
+Make a backup of `/etc/ssh/sshd_config` named _sshd_config.bak_
+
+Edit the original file to configure the _ssh daemon_
 
 **How to Configure**
 
@@ -33,3 +35,5 @@ Reloads the ssh daemon with the current configuration file
 # Setting Up DHCP
 
 Install _dhcp-server_ using the _dnf update manager_
+
+Make a backup of `/etc/dhcp/dhcpd_config` named _dhcpd_config.bak_
