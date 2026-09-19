@@ -62,3 +62,7 @@ For this lab you set options for:
 
 Start the _dhcpd_ service
 
+**Make sure to set dhcp to start on boot!**
+
+# Configure the Firewall
+
