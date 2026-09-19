@@ -44,10 +44,13 @@ subnet <subnet> netmask <netmask> {
    option <option-name> <option-data>;
    option <option-name> <option-data>;
    option <option-name> <option-data>;
+   range <start> <end>;
 }
 ```
 
 Use `man dhcp-options` to list all possible options
+
+**Remember:** Some options such as _range_ don't use the _option_ header
 
 For this lab you set options for:
 
