@@ -1,6 +1,6 @@
 # Disabling Administrator _ssh_ Priveliges
 
-Start editing the _sshd_config_ file, located at _/etc/ssh/sshd_config/_
+Edit the `/etc/ssh/sshd_config` file, add lines to add configurations
 
 **How to Configure**
 
@@ -29,3 +29,7 @@ Outputs any found configuration errors with the _sshd_config_ file
 `systemctl reload sshd`
 
 Reloads the ssh daemon with the current configuration file
+
+# Setting Up DHCP
+
+Install _dhcp-server_ using the _dnf update mananger_
