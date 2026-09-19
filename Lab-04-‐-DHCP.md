@@ -43,8 +43,16 @@ Edit the original file to configure the _dhcp daemon_
 **Configuring:**
 ```
 subnet <subnet> netmask <netmask> {
-   <option 1>;
-   <option 2>;
-   <option 3>;
+   option <option-name> <option-data>;
+   option <option-name> <option-data>;
+   option <option-name> <option-data>;
 }
 ```
+
+Use `man dhcp-options` to list all possible options
+
+For this lab you set options for:
+
+* routers
+* subnet-mask
+* 
