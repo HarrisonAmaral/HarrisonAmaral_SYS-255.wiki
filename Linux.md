@@ -60,6 +60,14 @@ Gives the owner of the file all permissions
 
 Changes the group of the file
 
+`setfacl <arguement> <file>`
+
+Configure the access control list for specific user permissions
+
+`setfacl -m u:<user>:rwx <file>`
+
+Gives the specified user all permissions for a file
+
 `sudo <command>`
 
 Run a command using _root_ privileges
