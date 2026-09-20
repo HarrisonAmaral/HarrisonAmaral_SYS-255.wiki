@@ -26,4 +26,4 @@ Permits groups to login through _ssh_
 
 Tests the current _sshd_config_ file for errors
 
-Reload the _sshd_ service
+**Reload** the _sshd_ service!
