@@ -71,3 +71,9 @@ Configure the firewall to allow _dhcp-service_ packets
 `firewall-cmd --add-service=dhcp --permanent`
 
 **_--permanent_ keeps the firewall configuration persistent through reboots!**
+
+Reload the firewall for all changes to apply
+
+# Having the Workstation Use DHCP
+
+Toggle the workstation to automatically assigned the DNS server and IP address
