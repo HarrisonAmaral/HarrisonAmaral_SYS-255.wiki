@@ -77,3 +77,9 @@ Reload the firewall for all changes to apply
 # Having the Workstation Use DHCP
 
 Toggle the workstation to automatically assigned the DNS server and IP address
+
+# Other DHCP Items
+
+**DHCP Release**
+When running the `ipconfig /release` command, the host unicasts a singular packet to the DHCP server. The DHCP packet has the DHCP Message Type 53, meaning "release". This tells the DHCP to return source hosts' IP address back to the pool of available IP addresses, as well as to no longer associate the host with the IP address.
+
