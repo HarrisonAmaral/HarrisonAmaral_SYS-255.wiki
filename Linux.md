@@ -48,11 +48,11 @@ Moves a file to a new directory
 
 Copies a file to a new location
 
-`chmod <who><operation><permissions>`
+`chmod <who><operation><permissions> <file>`
 
 Changes file permissions
 
-`chmod u=rwx`
+`chmod u=rwx <file>`
 
 Gives the owner of the file all permissions
 
