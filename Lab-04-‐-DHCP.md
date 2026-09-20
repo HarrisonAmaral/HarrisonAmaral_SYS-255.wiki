@@ -80,7 +80,14 @@ Toggle the workstation to automatically assigned the DNS server and IP address
 
 # Other DHCP Items
 
-**DHCP Release**
+**Release**
 
-When running the `ipconfig /release` command, the host unicasts a singular packet to the DHCP server. The DHCP packet has the DHCP Message Type 53, meaning "release". This tells the DHCP to return source hosts' IP address back to the pool of available IP addresses, as well as to no longer associate the host with the IP address.
+When running the `ipconfig /release` command, the host unicasts a singular packet to the DHCP server. The DHCP packet has the "release" DHCP Message Type. This tells the DHCP to return source hosts' IP address back to the pool of available IP addresses, as well as to no longer associate the host with the IP address.
 
+**Negative Acknowledgement**
+
+A negative acknowledgement is a packet sent by the server, when the client acknowledges an invalid IP address.  Following a negative acknowledgement, the client normally would proceed to send out a discover packet.
+
+**Decline**
+
+A decline is a packet sent by the client, when it determines that the offered IP address is already in use. A decline packet requires that the server is unaware the IP address is already in use, resulting in an offer being sent. A host can then send an ARP request for the IP, and if it finds it is already in use, it will decline the offer.
