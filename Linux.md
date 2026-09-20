@@ -56,6 +56,10 @@ Changes file permissions
 
 Gives the owner of the file all permissions
 
+`chgrp <group> <file>`
+
+Changes the group of the file
+
 `sudo <command>`
 
 Run a command using _root_ privileges
