@@ -24,6 +24,6 @@ Permits groups to login through _ssh_
 
 `sshd -t`
 
-Outputs any found configuration errors with the _sshd_config_ file
+Tests the current _sshd_config_ file for errors
 
 Reload the _sshd_ service
