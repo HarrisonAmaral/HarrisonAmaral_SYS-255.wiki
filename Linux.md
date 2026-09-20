@@ -48,6 +48,14 @@ Moves a file to a new directory
 
 Copies a file to a new location
 
+`chmod <who><operation><permissions>`
+
+Changes file permissions
+
+`chmod u=rwx`
+
+Gives the owner of the file all permissions
+
 `sudo <command>`
 
 Run a command using _root_ privileges
@@ -156,9 +164,13 @@ Deletes a user
 
 Changes the designated user's username to a new username
 
-`groups`
+`groups <user>`
 
 Outputs the groups the current user is apart of
+
+`groupadd <group>`
+
+Creates a new group
 
 # Important Files/Directories
 
