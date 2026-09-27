@@ -22,4 +22,4 @@ Customize what permissions are delegated to who
 
 Go to the _Delegation_ tab, and press the _Advanced..._ button
 
-**Make sure to set _Apply group policy_ to _false_ for the _Domain Computers_ group**
+Make sure to set _Apply group policy_ to _false_ for the _Domain Computers_ group
