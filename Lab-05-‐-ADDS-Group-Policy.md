@@ -14,5 +14,5 @@ Configure the policies
 
 I plan to go through my notes a couple times, making sure I have a good idea of all the steps I'll need to go through. I also plan to make a very broad list of steps to help me remember each part.
 
-<img width="4160" height="3502" alt="IMG_0182" src="https://github.com/user-attachments/assets/e0bb546e-d344-4b6a-8e5f-d147d8d3c82f" />
+<img width="4160" height="2000" alt="IMG_0182" src="https://github.com/user-attachments/assets/e0bb546e-d344-4b6a-8e5f-d147d8d3c82f" />
 
