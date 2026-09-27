@@ -29,3 +29,7 @@ Make sure to set _Apply group policy_ to _false_ for the _Domain Computers_ grou
 Right-click the policy, and select _Edit..._
 
 From here you can toggle or disable any configurations
+
+# Where to Disable Showing Last Logins
+
+<img width="610" height="188" alt="image" src="https://github.com/user-attachments/assets/067e072a-af06-4d3e-8399-ea6af2203ce4" />
