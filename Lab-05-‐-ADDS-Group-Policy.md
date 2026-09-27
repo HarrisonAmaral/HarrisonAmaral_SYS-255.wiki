@@ -10,7 +10,7 @@ Configure the policies
 
 **Make sure to update group policies!**
 
-# My preparation plan
+# My Preparation Plan
 
 I plan to go through my notes a couple times, making sure I have a good idea of all the steps I'll need to go through. I also plan to make a very broad list of steps to help me remember each part.
 
