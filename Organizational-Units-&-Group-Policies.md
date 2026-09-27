@@ -33,3 +33,13 @@ From here you can toggle or disable any configurations
 # Where to Disable Showing Last Logins
 
 <img width="610" height="188" alt="image" src="https://github.com/user-attachments/assets/067e072a-af06-4d3e-8399-ea6af2203ce4" />
+
+# Commands
+
+`gpupdate /force`
+
+Forces all objects to update to the current group policies
+
+`gpresult /scope <user/computer> /r`
+
+Gives you the policies effecting specifically the active computer or user
