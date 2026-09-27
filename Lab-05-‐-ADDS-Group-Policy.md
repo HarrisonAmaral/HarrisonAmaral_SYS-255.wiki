@@ -8,3 +8,7 @@ Set the targeted objects for each policy
 
 Configure the policies
 
+**Make sure to update group policies!**
+
+# My preparation plan
+
