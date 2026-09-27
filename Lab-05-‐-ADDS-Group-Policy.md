@@ -1,9 +1,10 @@
 # Setting up a GPO
 
-Create the main OU, and any necessary sub OUs
+Create the main OU, and any necessary sub OUs (Computers, Groups, Accounts, etc.)
 
-Create a group policy object
+Create any necessary group policy objects
 
-Set the objects effected by the policy
+Set the targeted objects for each policy
 
-Configure the policy
+Configure the policies
+
