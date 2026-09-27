@@ -8,7 +8,7 @@ Right-click on the domain, and create a new OU (This will be the main OU)
 
 Create more OU's within the main OU for your different object types (An account OU, a computer OU, a group OU, etc.)
 
-# Editing Group Policies
+# Setting Policy Filter
 
 _Server Manager > Tools > Group Policy Management_
 
@@ -23,3 +23,9 @@ Customize what permissions are delegated to who
 Go to the _Delegation_ tab, and press the _Advanced..._ button
 
 Make sure to set _Apply group policy_ to _false_ for the _Domain Computers_ group
+
+# Edit Group Policy
+
+Right-click the policy, and select _Edit..._
+
+From here you can toggle or disable any configurations
