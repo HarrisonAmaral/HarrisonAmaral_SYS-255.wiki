@@ -1,1 +1,1 @@
-ph
+A place to organize and categorize objects for easier administration.
