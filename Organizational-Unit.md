@@ -1,1 +1,25 @@
 A place to organize and categorize objects for easier administration.
+
+# Creating an OU Structure
+
+Open _Active Directory Users and Computers_
+
+Right-click on the domain, and create a new OU (This will be the main OU)
+
+Create more OU's within the main OU for your different object types (An account OU, a computer OU, a group OU, etc.)
+
+# Editing Group Policies
+
+_Server Manager > Tools > Group Policy Management_
+
+Right-click on the main OU, and select _Create a GPO in this domain, and Link it here_
+
+Inside the _Scope_ tab, there is a _Security Filtering_ section, which lists all groups the policy applies to.
+
+# Editing delegation
+
+Customize what permissions are delegated to who
+
+Go to the _Delegation_ tab, and press the _Advanced..._ button
+
+**Make sure to set _Apply group policy_ to _false_ for the _Domain Computers_ group**
