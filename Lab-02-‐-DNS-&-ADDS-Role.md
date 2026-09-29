@@ -104,6 +104,8 @@ The group for administrator within the domain is _Domain Admins_
 
 # Joining Workstations to the Domain
 
+Preferred DNS should be the domain controller
+
 **Flush DNS!**
 
 Open up _Computer Name/Domain Changes_
