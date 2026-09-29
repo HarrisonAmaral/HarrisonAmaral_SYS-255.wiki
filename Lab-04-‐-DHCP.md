@@ -34,7 +34,7 @@ Reload the _sshd_ service
 
 Install _dhcp-server_ using the _dnf update manager_
 
-Make a backup of `/etc/dhcp/dhcpd_config` named _dhcpd_config.bak_
+Make a backup of `/etc/dhcp/dhcpd.conf` named _dhcpd.conf.bak_
 
 Edit the original file to configure the _dhcp daemon_
 
