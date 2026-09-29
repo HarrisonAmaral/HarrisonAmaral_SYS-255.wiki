@@ -104,6 +104,8 @@ The group for administrator within the domain is _Domain Admins_
 
 # Joining Workstations to the Domain
 
+**Flush DNS!**
+
 Open up _Computer Name/Domain Changes_
 
 **Computer Name/Domain Changes:** _Settings > Advanced System Settings > Computer Name > Change..._
