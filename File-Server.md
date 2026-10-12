@@ -8,6 +8,8 @@ Set the **static** IP configurations
 
 Add it to the **domain**
 
+Add **pointer and address records**
+
 # Tools and Features
 
 Add the server using the _Server Manager_ on the domain controller
