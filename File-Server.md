@@ -33,3 +33,7 @@ _Remote Server Administration Tools > File Service Tools_
 _File Server Resource Manager Tools_ **feature**:
 
 _Remote Server Administration Tools > File Service Tools > File Server Resource Manager Tools_
+
+# Configure the File Server Firewall
+
+`netsh advfirewall firewall set rule group=”Remote File Server Resource Manager Management” new enable=yes`
