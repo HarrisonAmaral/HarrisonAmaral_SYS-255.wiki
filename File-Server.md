@@ -40,3 +40,8 @@ _Remote Server Administration Tools > File Service Tools > File Server Resource 
 
 Opens the firewall for managing the file server.
 
+# Adding Shares
+
+From the _Server Manager_ you can add shares now
+
+**Remember**: Remove _Everyone_ from privileges unless you genuinely want **Everyone** to have access to it 
