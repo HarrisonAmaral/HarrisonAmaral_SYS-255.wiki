@@ -10,18 +10,26 @@ Add it to the **domain**
 
 Add **pointer and address records**
 
-# Tools and Features
+# Roles and Features
 
-Add the server using the _Server Manager_ on the domain controller
+Add roles and features via the _Server Manager_
 
-Add the _File Server_ **role** to the fs01 VM:
+### File Server Roles and Features
+
+_File Server_ **role**:
 
 _File and Storage Services > File and iSCSI Services > File Server_
 
-Add the _File Service Tools_ **feature** to the ad02 VM:
+_File Server Resource Manager_ **role**:
+
+_File and Storage Services > File and iSCSI Services > File Server Resource Manager_
+
+### Domain Controller Roles and Features
+
+_File Service Tools_ **feature**:
 
 _Remote Server Administration Tools > File Service Tools_
 
-Add the _File Server Resource Manager Tools_ **feature** to the ad02 VM:
+_File Server Resource Manager Tools_ **feature**:
 
 _Remote Server Administration Tools > File Service Tools > File Server Resource Manager Tools_
