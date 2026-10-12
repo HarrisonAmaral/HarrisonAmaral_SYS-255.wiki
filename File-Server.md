@@ -14,4 +14,4 @@ Add the server using the _Server Manager_ on you active directory device
 
 Enable the _File Server_ role:
 
-`File and Storage Services`
+_File and Storage Services > File and iSCSI Services > File Server_
