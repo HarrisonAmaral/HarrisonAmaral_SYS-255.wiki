@@ -44,4 +44,14 @@ Opens the firewall for managing the file server.
 
 From the _Server Manager_ you can add shares now
 
-**Remember**: Remove _Everyone_ from privileges unless you genuinely want **Everyone** to have access to it 
+**Remember**: Remove _Everyone_ from privileges unless you genuinely want **Everyone** to have access to it
+
+# Mapping Shares
+
+Add a GPO for the users you want the mapping to apply to
+
+Add a new _Mapped Drive_:
+
+_User Configurations > Preferences > Windows Settings > Drive Maps_
+
+Add a new mapping, and set the file location, label, and desired letter label
