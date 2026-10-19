@@ -14,3 +14,5 @@ Use **--permanent** when making **firewall** configurations!
 
 **Restart services** after configurations!
 
+Disable **root** ssh!
+
