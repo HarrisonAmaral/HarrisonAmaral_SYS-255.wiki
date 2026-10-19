@@ -4,6 +4,12 @@ Setup the virtual machine
 
 Add the line _PermitRootLogin no_ to the /etc/ssh/sshd_config file
 
+### HTTP
+
+**Daemon**
+
+Remember to use systemctl to add and **ENABLE** httpd
+
 **Configure the Firewall**
 
 `firewall-cmd --permanent --add-service=http`
