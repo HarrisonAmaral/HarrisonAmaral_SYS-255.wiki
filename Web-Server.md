@@ -22,7 +22,7 @@ _These configure the firewall to allow these services, which are necessary for a
 
 **Page Directory:** `/var/www/html/`
 
-Remove any welcome page, and add your own `index.html` file
+Remove any welcome page, and add your own `index.php` file
 
 **Install PHP!** (Restart httpd after)
 
