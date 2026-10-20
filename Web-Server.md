@@ -2,7 +2,7 @@ Setup the virtual machine
 
 **Disable root login**
 
-Add the line _PermitRootLogin no_ to the 1/etc/ssh/sshd_config1 file
+Add the line _PermitRootLogin no_ to the `/etc/ssh/sshd_config` file
 
 ### HTTP
 
@@ -21,4 +21,8 @@ _These configure the firewall to allow these services, which are necessary for a
 ### Editing the Page
 
 **Page Directory:** `/var/www/html/`
+
+Remove any welcome page, and add your own `index.html` file
+
+**Install PHP!** (Restart httpd after)
 
