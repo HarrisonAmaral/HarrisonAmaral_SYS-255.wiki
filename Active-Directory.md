@@ -73,3 +73,7 @@ Open the _Change..._ window
 Enter the domain you want to add the workstation to
 
 Enter a domain administrator's credentials to allow the request
+
+# realmd
+
+**Command to Install:** `Install realmd samba samba-common oddjob oddjob-mkhomedir sssd`
