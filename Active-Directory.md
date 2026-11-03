@@ -78,4 +78,4 @@ Enter a domain administrator's credentials to allow the request
 
 **Command to Install:** `dnf install realmd samba samba-common oddjob oddjob-mkhomedir sssd adcli`
 
-**Command to Join:** `sudo realm join --user=your-domain-admin-username@YOURDOMAIN.LOCAL YOURDOMAIN.LOCAL`
+**Command to Join:** `sudo realm join -v -U your-domain-admin-username YOURDOMAIN.LOCAL`
