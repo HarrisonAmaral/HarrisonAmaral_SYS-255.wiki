@@ -18,7 +18,9 @@ Full Command: `ssh -p 2220 bandit0@bandit.labs.overthewire.org`
 
 ### Find the _readme_ file
 
-**Start:** 'home'
+**Location:** _home directory_
+
+**File Name:** _readme_
 
 First Command: `find /home -type f -name 'readme'`
 
@@ -29,3 +31,19 @@ Second Command: `cat ./bandit0/readme`
 Exit current session
 
 Final Command: `ssh -p 2220 bandit1@bandit.labs.overthewire.org`
+
+# Level 3
+
+### Find the **-** file
+
+**Location:** _home directory_
+
+**File Name:** **-**
+
+First Command: `find ./ -type f -name '-'`
+
+Second Command: `cat /home/bandit1/-`
+
+Exit current session
+
+Final Command: `ssh -p 2220 bandit2@bandit.labs.overthewire.org`
