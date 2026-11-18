@@ -1,5 +1,7 @@
 # Level 1
 
+### SSH into Bandit Bash
+
 We are given:
 
 **Host:** _bandit.labs.overthewire.org_
@@ -13,3 +15,9 @@ We are given:
 Full Command: 'ssh -p 2220 bandit0@bandit.labs.overthewire.org'
 
 # Level 2
+
+### Find the _readme_ file
+
+**Start:** 'home'
+
+First Command: 'find /home -type f -name 'readme''
