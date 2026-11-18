@@ -56,6 +56,6 @@ Final Command: `ssh -p 2220 bandit2@bandit.labs.overthewire.org`
 
 **File Name:** _--spaces in this filename--_
 
-First Command: `find ./ -type f -name '--spaces in this filename--'
+First Command: `find ./ -type f -name '--spaces in this filename--'`
 
 Second Command: `cat ./'--spaces in this filename--'`
