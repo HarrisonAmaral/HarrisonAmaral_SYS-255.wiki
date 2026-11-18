@@ -164,3 +164,26 @@ Final Command: `ssh -p 2220 bandit9@bandit.labs.overthewire.org`
 
 # Level 9
 
+### Find the string following several '=' signs
+
+**Location:** _data.txt_
+
+**Requirement:** _Preceded by several '=' signs_
+
+First Command: `strings data.txt | grep '==='`
+
+Exit current session
+
+Final Command: `ssh -p 2220 bandit10@bandit.labs.overthewire.org`
+
+# Level 10
+
+### Decode base64
+
+**Location:** _data.txt_
+
+First Command: `base64 -d data.txt`
+
+Exit current session
+
+Final Command: `ssh -p 2220 bandit11@bandit.labs.overthewire.org`
