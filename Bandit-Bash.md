@@ -21,3 +21,9 @@ Full Command: `ssh -p 2220 bandit0@bandit.labs.overthewire.org`
 **Start:** 'home'
 
 First Command: `find /home -type f -name 'readme'`
+
+Second Command: `cat ./bandit0/readme`
+
+**Open a document and paste the password into it!**
+
+Final Command: `ssh -p 2220 bandit1@bandit.labs.overthewire.org`
