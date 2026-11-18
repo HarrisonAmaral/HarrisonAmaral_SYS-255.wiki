@@ -59,3 +59,23 @@ Final Command: `ssh -p 2220 bandit2@bandit.labs.overthewire.org`
 First Command: `find ./ -type f -name '--spaces in this filename--'`
 
 Second Command: `cat ./'--spaces in this filename--'`
+
+Exit current session
+
+Final Command: `ssh -p 2220 bandit3@bandit.labs.overthewire.org`
+
+# Level 4
+
+### Find the hidden file
+
+**Location:** _inhere directory_
+
+First Command: `cd inhere`
+
+Second Command: `ls -a`
+
+Third Command: `cat ./'...Hiding-From-You'`
+
+Exit current session
+
+Final Command: `ssh -p 2220 bandit4@bandit.labs.overthewire.org`
