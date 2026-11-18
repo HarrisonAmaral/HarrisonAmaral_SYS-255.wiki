@@ -1,4 +1,4 @@
-# Level 1
+# Level 0
 
 ### SSH into Bandit Bash
 
@@ -14,7 +14,7 @@ We are given:
 
 Full Command: `ssh -p 2220 bandit0@bandit.labs.overthewire.org`
 
-# Level 2
+# Level 1
 
 ### Find the _readme_ file
 
@@ -32,7 +32,7 @@ Exit current session
 
 Final Command: `ssh -p 2220 bandit1@bandit.labs.overthewire.org`
 
-# Level 3
+# Level 2
 
 ### Find the **-** file
 
@@ -47,3 +47,13 @@ Second Command: `cat /home/bandit1/-`
 Exit current session
 
 Final Command: `ssh -p 2220 bandit2@bandit.labs.overthewire.org`
+
+# Level 3
+
+### Find the spaced file
+
+**Location:** _home directory_
+
+**File Name:** _--spaces in this filename--_
+
+First Command: `find ./ -type f -name '--spaces in this filename--'
