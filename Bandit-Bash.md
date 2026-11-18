@@ -14,7 +14,7 @@ We are given:
 
 Full Command: `ssh -p 2220 bandit0@bandit.labs.overthewire.org`
 
-# Level 1
+# Level 0.5
 
 ### Find the _readme_ file
 
@@ -32,7 +32,7 @@ Exit current session
 
 Final Command: `ssh -p 2220 bandit1@bandit.labs.overthewire.org`
 
-# Level 2
+# Level 1
 
 ### Find the **-** file
 
@@ -48,7 +48,7 @@ Exit current session
 
 Final Command: `ssh -p 2220 bandit2@bandit.labs.overthewire.org`
 
-# Level 3
+# Level 2
 
 ### Find the spaced file
 
@@ -64,7 +64,7 @@ Exit current session
 
 Final Command: `ssh -p 2220 bandit3@bandit.labs.overthewire.org`
 
-# Level 4
+# Level 3
 
 ### Find the hidden file
 
@@ -79,3 +79,42 @@ Third Command: `cat ./'...Hiding-From-You'`
 Exit current session
 
 Final Command: `ssh -p 2220 bandit4@bandit.labs.overthewire.org`
+
+# Level 4
+
+### Locate the human-readable file
+
+**Location:** _inhere directory_
+
+**Target File:** _Human-readable_
+
+First Command: `cd inhere`
+
+Second Command: `file ./*`
+
+Third Command: `cat ./'-file07'`
+
+Exit current session
+
+Final Command: `ssh -p 2220 bandit5@bandit.labs.overthewire.org`
+
+# Level 5
+
+### Search for a specific file
+
+**Location:** _inhere directory_
+
+**Requirements:** _human-readable, 1033 bytes in size, and not executable_
+
+First Command: `cd inhere`
+
+Second Command: `find ./ -type f -size 1033c ! executable -exec file {} +`
+
+Third Command: `cat ./maybehere07/'.file2'`
+
+Exit current session
+
+Final Command: `ssh -p 2220 bandit6@bandit.labs.overthewire.org`
+
+# Level 6
+
