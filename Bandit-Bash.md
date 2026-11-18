@@ -281,3 +281,53 @@ Exit current session
 Final Command: `ssh -p 2220 bandit16@bandit.labs.overthewire.org`
 
 # Level 16
+
+### Locate server by service
+
+First Command: `nmap -sV -p 31000-32000 localhost
+
+Second Command: 'echo '(recent password)' | openssl s_client -connect localhost:31790 -quiet`
+
+Exit current session
+
+Final Command: `ssh -p 2220 -i (New file containing private key) bandit17@bandit.labs.overthewire.org`
+
+# Level 17
+
+### Finding differences between files
+
+First Command: `diff passwords.old passwords.new`
+
+Exit current session
+
+Final Command: `ssh -p 2220 bandit18@bandit.labs.overthewire.org`
+
+**You should get kicked out with the "Byebye !" response!**
+
+# Level 18
+
+### Get past an auto log out script
+
+First Command: `ssh -p 2220 bandit18@bandit.labs.overthewire.org "cat readme"`
+
+Final Command: `ssh -p 2220 bandit19@bandit.labs.overthewire.org`
+
+# Level 19
+
+### Utilize scripts
+
+First Command: `./bandit20-do`
+
+Second Command: `./bandit20-do cat /etc/bandit_pass/bandit20`
+
+Exit current session
+
+Final Command: `ssh -p 2220 bandit20@bandit.labs.overthewire.org`
+
+# Level 20
+
+### Setup and listen onto a port
+
+First Command: `cat /etc/bandit_pass/bandit20 | nc -l -p 15513 &`
+
+Final Command: `./suconnect 15513`
