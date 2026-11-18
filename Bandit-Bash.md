@@ -246,3 +246,38 @@ Third Command: `type bandit14`
 
 # Level 14
 
+### Tell a port something
+
+**Location:** _localhost_
+
+**Port:** _30000_
+
+**Message:** _Most recent password_
+
+First Command: `ssh -p 2220 bandit13@bandit.labs.overthewire.org`
+
+Second Command: `echo '(recent password)' | nc localhost 30000`
+
+Exit current session
+
+Final Command: `ssh -p 2220 bandit15@bandit.labs.overthewire.org`
+
+# Level 15
+
+### Send most recent password via SSL
+
+**Location:** _localhost_
+
+**Port:** _30001_
+
+**Message:** _Most recent password_
+
+**Method:** _openssl_
+
+First Command: `echo '(recent password)' | openssl s_client -connect localhost:30001 -quiet`
+
+Exit current session
+
+Final Command: `ssh -p 2220 bandit16@bandit.labs.overthewire.org`
+
+# Level 16
