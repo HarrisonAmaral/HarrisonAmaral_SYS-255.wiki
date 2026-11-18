@@ -223,3 +223,26 @@ Commands:
 * `(Zip method) -d decode.(Zip extension)`
 
 * Repeat
+
+Exit current session
+
+Final Command: `ssh -p 2220 bandit13@bandit.labs.overthewire.org`
+
+# Level 13
+
+### Copying a file via shell
+
+**Have:** _User and private key_
+
+**Location:** _/etc/bandit_pass/bandit14_
+
+Exit current session
+
+First Command: `scp -P 2220 bandit13@bandit.labs.overthewire.org:~/sshkey.private ./`
+
+Second Command: `scp -i sshkey.private -P 2220 bandit14@bandit.labs.overthewire.org:/etc/bandit_pass/bandit14 ./`
+
+Third Command: `type bandit14`
+
+# Level 14
+
