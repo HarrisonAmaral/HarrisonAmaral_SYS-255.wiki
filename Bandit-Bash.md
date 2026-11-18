@@ -42,7 +42,7 @@ Final Command: `ssh -p 2220 bandit1@bandit.labs.overthewire.org`
 
 First Command: `find ./ -type f -name '-'`
 
-Second Command: `cat /home/bandit1/-`
+Second Command: `cat ./-`
 
 Exit current session
 
@@ -57,3 +57,5 @@ Final Command: `ssh -p 2220 bandit2@bandit.labs.overthewire.org`
 **File Name:** _--spaces in this filename--_
 
 First Command: `find ./ -type f -name '--spaces in this filename--'
+
+Second Command: `cat ./'--spaces in this filename--'`
