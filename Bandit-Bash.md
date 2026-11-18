@@ -108,7 +108,7 @@ Final Command: `ssh -p 2220 bandit5@bandit.labs.overthewire.org`
 
 First Command: `cd inhere`
 
-Second Command: `find ./ -type f -size 1033c ! executable -exec file {} +`
+Second Command: `find ./ -type f -size 1033c ! -executable -exec file {} +`
 
 Third Command: `cat ./maybehere07/'.file2'`
 
@@ -118,3 +118,32 @@ Final Command: `ssh -p 2220 bandit6@bandit.labs.overthewire.org`
 
 # Level 6
 
+### Search for specific file
+
+**Location:** _server_
+
+**Requirements:** _owned by user bandit7, owned by group bandit6, 33 bytes in size
+
+First Command: `cd  /`
+
+Second Command: `find -size 33c -user 'bandit7' -group 'bandit6' |& grep -v 'find'`
+
+Third Command `cat ./var/lib/dpkg/info/bandit7.password`
+
+Exit current session
+
+Final Command: `ssh -p 2220 bandit7@bandit.labs.overthewire.org`
+
+# Level 7
+
+### Search for text
+
+**Location:** _data.txt_
+
+**Position:** _Beside "millionth"_
+
+First command: `grep 'millionith' data.txt`
+
+Exit current session
+
+Final Command: `ssh -p 2220 bandit8@bandit.labs.overthewire.org`
