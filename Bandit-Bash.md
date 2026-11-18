@@ -187,3 +187,39 @@ First Command: `base64 -d data.txt`
 Exit current session
 
 Final Command: `ssh -p 2220 bandit11@bandit.labs.overthewire.org`
+
+# Level 11
+
+### Decode a Caesar cypher
+
+**Location:** _data.txt_
+
+**Information:** _The password is shifted by 13 characters_
+
+First Command: `strings data.txt | tr 'a-zA-Z' 'n-za-mN-ZA-M'`
+
+Exit current session
+
+Final Command: `ssh -p 2220 bandit12@bandit.labs.overthewire.org`
+
+# Level 12
+
+### Decode a hex dump
+
+Commands:
+
+* `mkdir /tmp/existin`
+
+* `cp ./data.txt /tmp/existin`
+
+* `cd /tmp/existin`
+
+* `xxd -r data.txt > decode.txt`
+
+* `file decode.txt`
+
+* `mv decode.txt decode.(Zipped method extension)`
+
+* `(Zip method) -d decode.(Zip extension)`
+
+* Repeat
