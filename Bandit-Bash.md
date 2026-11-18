@@ -26,4 +26,6 @@ Second Command: `cat ./bandit0/readme`
 
 **Open a document and paste the password into it!**
 
+Exit current session
+
 Final Command: `ssh -p 2220 bandit1@bandit.labs.overthewire.org`
