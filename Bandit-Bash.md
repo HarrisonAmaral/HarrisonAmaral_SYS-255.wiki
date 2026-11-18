@@ -147,3 +147,20 @@ First command: `grep 'millionith' data.txt`
 Exit current session
 
 Final Command: `ssh -p 2220 bandit8@bandit.labs.overthewire.org`
+
+# Level 8
+
+### Search for the unique password
+
+**Location:** _data.txt_
+
+**Requirement:** _It's unique_
+
+First Command: `grep -oE '\w+' data.txt | sort | uniq -u`
+
+Exit current session
+
+Final Command: `ssh -p 2220 bandit9@bandit.labs.overthewire.org`
+
+# Level 9
+
