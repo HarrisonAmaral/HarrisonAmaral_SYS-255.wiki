@@ -12,7 +12,7 @@ We are given:
 
 **Password:** _bandit0_
 
-Full Command: 'ssh -p 2220 bandit0@bandit.labs.overthewire.org'
+Full Command: `ssh -p 2220 bandit0@bandit.labs.overthewire.org`
 
 # Level 2
 
@@ -20,4 +20,4 @@ Full Command: 'ssh -p 2220 bandit0@bandit.labs.overthewire.org'
 
 **Start:** 'home'
 
-First Command: 'find /home -type f -name 'readme''
+First Command: `find /home -type f -name 'readme'`
