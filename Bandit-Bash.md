@@ -284,9 +284,9 @@ Final Command: `ssh -p 2220 bandit16@bandit.labs.overthewire.org`
 
 ### Locate server by service
 
-First Command: `nmap -sV -p 31000-32000 localhost
+First Command: `nmap -sV -p 31000-32000 localhost`
 
-Second Command: 'echo '(recent password)' | openssl s_client -connect localhost:31790 -quiet`
+Second Command: `echo '(recent password)' | openssl s_client -connect localhost:31790 -quiet`
 
 Exit current session
 
